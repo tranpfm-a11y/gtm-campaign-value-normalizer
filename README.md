@@ -4,6 +4,8 @@ Variablenvorlage für den Web-Container von Google Tag Manager. Sie bereinigt ei
 
 Autor: Nam Tran, Google Ads und Tracking, München, https://nam-tran.de
 
+Hilfe bei Einrichtung oder Prüfung deines Trackings: [Tracking-Beratung](https://nam-tran.de/tracking-beratung/).
+
 English summary below.
 
 ## Wofür
@@ -69,4 +71,4 @@ Web container variable template that cleans one campaign value (for example `utm
 
 Google Analytics treats campaign values as case sensitive (`google` and `Google` are different values), see https://support.google.com/analytics/answer/10917952.
 
-Author: Nam Tran, https://nam-tran.de. License: Apache 2.0.
+Author: Nam Tran, https://nam-tran.de. License: Apache 2.0. Help with your tracking setup (in German): https://nam-tran.de/tracking-beratung/
