@@ -1,0 +1,5 @@
+homepage: "https://nam-tran.de"
+documentation: "https://github.com/GITHUB-KONTO/gtm-campaign-value-normalizer#readme"
+versions:
+  - sha: COMMIT-SHA-VON-TEMPLATE-TPL
+    changeNotes: Initial release.
