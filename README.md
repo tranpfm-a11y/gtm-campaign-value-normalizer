@@ -76,6 +76,7 @@ Google Analytics treats campaign values as case sensitive (`google` and `Google`
 Nam Tran, Freelancer für Google Ads und Tracking in München.
 
 - Website: [nam-tran.de](https://nam-tran.de/)
+- LinkedIn: [Nam Tran](https://www.linkedin.com/in/namtranmuenchen/)
 - Hilfe bei Einrichtung oder Prüfung deines Trackings: [Tracking-Beratung](https://nam-tran.de/tracking-beratung/)
 - Fragen zur Vorlage: [GitHub Issues](https://github.com/tranpfm-a11y/gtm-campaign-value-normalizer/issues)
 
